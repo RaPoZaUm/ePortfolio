@@ -460,19 +460,24 @@ a.card .icon { color: var(--fox); }
 }
 .award-icon .icon { width: 24px; height: 24px; }
 
-.goal-list { list-style: none; margin: 0; padding: 0; counter-reset: goal; display: grid; gap: 1rem; }
+.goal-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
 .goal-list li {
-    counter-increment: goal;
     display: flex;
     gap: 1.25rem;
     align-items: center;
 }
-.goal-list li::before {
-    content: counter(goal, decimal-leading-zero);
-    font: 700 1.6rem var(--font-mono);
-    color: var(--fox);
-    min-width: 2.2ch;
+.goal-list h3 { margin-bottom: .25rem; }
+.goal-check {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--accent-ink);
 }
+.goal-check .icon { width: 22px; height: 22px; stroke-width: 3; }
 
 /* ---------- Contact ---------- */
 .contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
