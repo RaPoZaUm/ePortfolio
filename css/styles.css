@@ -398,7 +398,7 @@ a.card .icon { color: var(--fox); }
     padding: 0;
     color: var(--muted);
 }
-.contact-inline li, .contact-list li { display: flex; align-items: center; gap: .5rem; }
+.contact-inline li { display: flex; align-items: center; gap: .5rem; }
 
 .resume-layout {
     display: grid;
@@ -480,31 +480,17 @@ a.card .icon { color: var(--fox); }
 .goal-check .icon { width: 22px; height: 22px; stroke-width: 3; }
 
 /* ---------- Contact ---------- */
-.contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
-.contact-list .icon { color: var(--fox); }
-
-.form { display: grid; gap: 1rem; }
-.form-row { display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; }
-@media (max-width: 520px) { .form-row { grid-template-columns: 1fr; } }
-.field { display: grid; gap: .35rem; }
-.field label { font: 700 .95rem var(--font-mono); }
-.field input, .field textarea {
-    width: 100%;
-    padding: .75rem .9rem;
-    font: inherit;
-    color: var(--text);
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    transition: border-color .15s, box-shadow .15s;
+.contact-card .award-icon { margin-bottom: 1rem; }
+.contact-card h3 { margin-bottom: .25rem; }
+.contact-card p { overflow-wrap: anywhere; }
+.contact-location {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    margin-top: 1.5rem;
+    color: var(--muted);
 }
-.field textarea { resize: vertical; min-height: 9rem; }
-.field input:focus, .field textarea:focus {
-    outline: none;
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
-}
-.hidden { display: none; }
+.contact-location .icon { color: var(--fox); }
 
 /* ---------- Footer ---------- */
 .site-footer {
