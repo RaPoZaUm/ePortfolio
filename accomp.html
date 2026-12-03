@@ -1,60 +1,96 @@
 <!DOCTYPE html>
 <!--
     Author: Carlos Ramos
-    WEBD1000 - Final Project
+    ePortfolio (first built for WEBD1000 - Final Project, redesigned 2026)
 -->
 <html lang="en">
-
 <head>
-    <title>CVSR - Accomplishments</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="portfolio_base.css">
-    <link rel="stylesheet" href="portfolio_layout.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accomplishments | Carlos Ramos</title>
+    <meta name="description" content="Awards and accomplishments of Carlos Ramos.">
+    <meta name="theme-color" content="#0e6e66">
+    <link rel="icon" type="image/png" href="cvsramos-favicon-color.png">
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem("theme"); } catch (e) {}
+            if (!t) { t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; }
+            document.documentElement.setAttribute("data-theme", t);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lekton:wght@400;700&family=Rubik:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/site.js" defer></script>
 </head>
-
 <body>
-    <div class="NavigationBar">
-        <a href="index.html" class="active">Home</a>
-        <!-- Navigation links (hidden by default) -->
-        <div id="myLinks">
-          <a href="goals.html">Goals</a>
-          <a href="skills.html">Skills</a>
-          <a href="resume.html">Resume</a>
-          <a href="accomp.html">Accomplishments</a>
-          <a href="contact.html">Contact</a>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark bracket" aria-hidden="true">CR</span>
+                <span class="brand-name">Carlos Ramos<small>ePortfolio</small></span>
+            </a>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="accomp.html" aria-current="page">Accomplishments</a></li>
+                <li><a href="goals.html">Goals</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="icon-button theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false">
+                <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            </button>
+            <button class="icon-button menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            </button>
         </div>
-        <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links -->
-        <a href="javascript:void(0);" class="icon" onclick="toggleNavigation()">
-          <i class="fa fa-bars"></i>
-        </a>
-      </div>
-    <div id="Splash_image">
-        <img src="https://media.discordapp.net/attachments/1064535877927305347/1064536930349494292/RaPoZaUm_futuristic_fox_3_6f21ff64-2034-4335-8449-50240f7b6e14.png"
-            width="250" alt="Image of a Futuristic Fox">
-    </div>
-    <div class="hint">
-        <p>Hover over the image for a surprise!</p>
-    </div>
-    <div id="PageTitle">
-        <h1>Accomplishments</h1>
-    </div>
-    <div id="Accomplishments">
-        <p>Here are some of my accomplishments:</p>
-        <ul>
-            <li>Won the Extra Mile Award on the Halifax Innovation Challenge 2022</li>
-            <li>Won the 3rd prize on the What's your Challenge on the NSCC IT Job Fair 2023</li>
-        </ul>
+    </header>
+
+    <main id="main">
+        <section class="page-header container">
+            <p class="eyebrow">Accomplishments</p>
+            <h1>Accomplishments</h1>
+            <p>Here are some of my accomplishments:</p>
+        </section>
+
+        <section class="section container">
+            <div class="grid-2">
+                <article class="card award">
+                    <span class="award-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg></span>
+                    <div>
+                        <p class="eyebrow">2022</p>
+                        <h3>Extra Mile Award</h3>
+                        <p>Halifax Innovation Challenge 2022, with Team 23, presenting the Eco AI idea.</p>
+                    </div>
+                </article>
+                <article class="card award">
+                    <span class="award-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg></span>
+                    <div>
+                        <p class="eyebrow">2023</p>
+                        <h3>3rd Prize, What&rsquo;s Your Challenge</h3>
+                        <p>NSCC IT Job Fair 2023, under the 20/20 Digital statement, with Team 23.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Carlos Ramos &middot; Halifax, Nova Scotia</p>
+            <div class="social">
+                <a href="https://www.linkedin.com/in/cvsramos/" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                <a href="https://github.com/RaPoZaUm" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+                <a href="mailto:cvsramos@gmail.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></a>
+            </div>
         </div>
-        <script>
-            function toggleNavigation() {
-                var x = document.getElementById("myLinks");
-                if (x.style.display === "block") {
-                    x.style.display = "none";
-                } else {
-                    x.style.display = "block";
-                }
-            }
-        </script>
+    </footer>
 </body>
+</html>
