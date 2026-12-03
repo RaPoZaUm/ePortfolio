@@ -1,76 +1,112 @@
 <!DOCTYPE html>
 <!--
     Author: Carlos Ramos
-    WEBD1000 - Final Project
+    ePortfolio (first built for WEBD1000 - Final Project, redesigned 2026)
 -->
 <html lang="en">
-    
-
 <head>
-    <title>CVSR - ePortfolio main page</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="portfolio_base.css">
-    <link rel="stylesheet" href="portfolio_layout.css">
-</head>
-
-<body>
-    <div class="NavigationBar">
-        <a href="index.html" class="active">Home</a>
-        <!-- Navigation links (hidden by default) -->
-        <div id="myLinks">
-            <a href="goals.html">Goals</a>
-            <a href="skills.html">Skills</a>
-            <a href="resume.html">Resume</a>
-            <a href="accomp.html">Accomplishments</a>
-            <a href="contact.html">Contact</a>
-        </div>
-        <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links -->
-        <a href="javascript:void(0);" class="icon" onclick="toggleNavigation()">
-            <i class="fa fa-bars"></i>
-        </a>
-    </div>
-
-    <div id="Splash_image">
-        <img src="https://media.discordapp.net/attachments/1064535877927305347/1064536930349494292/RaPoZaUm_futuristic_fox_3_6f21ff64-2034-4335-8449-50240f7b6e14.png"
-            width="250" alt="Image of a Futuristic Fox">
-    </div>
-    <div class="hint">
-        <p>Hover over the image for a surprise!</p>
-    </div>
-    <div id="PageTitle">
-        <h1>Home</h1>
-    </div>
-    <section id="IndexPage">
-        <div id="Welcome">
-            <h2>Hello there!<br>Welcome to the ePortfolio of Carlos Ramos!</h2>
-        </div>
-        <div id="lipsum">
-            <p>Who am I?<br>
-
-                I'm a Brazilian Law Graduate who decided to reboot my career and come to Canada to study new stuff!<br>
-                I'm here with my wife, Thayale, and together we're starting our married life here in Halifax, NS.<br>
-                This is the first version of my ePortfolio, and I'm still working on it, so please be patient with
-                me.<br>
-            </p>
-            <p>What do I do?<br>
-                I'm currently studying at the Nova Scotia Community College, enrolled at the IT Database Adminstration
-                program.<br>
-            </p>
-            <p>
-                Now go ahead and check out the other pages of my ePortfolio!<br>
-            </p>
-        </div>
-    </section>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Carlos Ramos</title>
+    <meta name="description" content="ePortfolio of Carlos Ramos, IT Database Administration, Halifax NS.">
+    <meta name="theme-color" content="#0e6e66">
+    <link rel="icon" type="image/png" href="cvsramos-favicon-color.png">
     <script>
-        function toggleNavigation() {
-            var x = document.getElementById("myLinks");
-            if (x.style.display === "block") {
-                x.style.display = "none";
-            } else {
-                x.style.display = "block";
-            }
-        }
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem("theme"); } catch (e) {}
+            if (!t) { t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; }
+            document.documentElement.setAttribute("data-theme", t);
+        })();
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lekton:wght@400;700&family=Rubik:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/site.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark bracket" aria-hidden="true">CR</span>
+                <span class="brand-name">Carlos Ramos<small>ePortfolio</small></span>
+            </a>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="accomp.html">Accomplishments</a></li>
+                <li><a href="goals.html">Goals</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="icon-button theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false">
+                <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            </button>
+            <button class="icon-button menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero container">
+            <div>
+                <p class="eyebrow">Hello there!</p>
+                <h1>Welcome to the ePortfolio of <span>Carlos Ramos</span>.</h1>
+                <p class="lead">A Brazilian law graduate who rebooted his career in Canada and now builds with data, databases and code.</p>
+                <div class="actions">
+                    <a class="button" href="projects.html">See my projects <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+                    <a class="button ghost" href="contact.html">Get in touch</a>
+                </div>
+            </div>
+            <figure class="fox bracket" tabindex="0">
+                <img src="imgs/Future%20Fox.png" width="512" height="512" alt="Illustration of a futuristic fox, half fur and half machinery">
+                <figcaption>Hover over the fox for a surprise!</figcaption>
+            </figure>
+        </section>
+
+        <section class="section container">
+            <div class="grid-2">
+                <article class="card">
+                    <h2>Who am I?</h2>
+                    <p>I'm a Brazilian Law Graduate who decided to reboot my career and come to Canada to study new stuff!</p>
+                    <p>I'm here with my wife, Thayale, and together we're starting our married life here in Halifax, NS.</p>
+                </article>
+                <article class="card">
+                    <h2>What do I do?</h2>
+                    <p>I'm currently studying at the Nova Scotia Community College, enrolled in the IT Database Administration program.</p>
+                    <p>Now go ahead and check out the other pages of my ePortfolio!</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container" aria-labelledby="explore">
+            <h2 class="section-title" id="explore">Explore</h2>
+            <div class="grid">
+                <a class="card" href="projects.html"><h3>Projects <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg></h3><p>Open source mods and tools I build and maintain.</p></a>
+                <a class="card" href="skills.html"><h3>Skills <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg></h3><p>Languages, databases, networking and systems.</p></a>
+                <a class="card" href="resume.html"><h3>Resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg></h3><p>Education, experience and a printable resume.</p></a>
+                <a class="card" href="accomp.html"><h3>Accomplishments <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg></h3><p>Awards from innovation challenges in Halifax.</p></a>
+                <a class="card" href="goals.html"><h3>Goals <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg></h3><p>Where I'm heading next.</p></a>
+                <a class="card" href="contact.html"><h3>Contact <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg></h3><p>Send me a message or connect on LinkedIn.</p></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Carlos Ramos &middot; Halifax, Nova Scotia</p>
+            <div class="social">
+                <a href="https://www.linkedin.com/in/cvsramos/" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                <a href="https://github.com/RaPoZaUm" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+                <a href="mailto:cvsramos@gmail.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></a>
+            </div>
+        </div>
+    </footer>
 </body>
+</html>
